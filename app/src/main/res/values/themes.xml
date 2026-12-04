@@ -13,6 +13,7 @@
 
     <style name="Theme.PrismKeyboard.Settings" parent="Theme.PrismKeyboard">
         <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowBackground">@android:color/white</item>
     </style>
 
     <style name="Widget.PrismKeyboard.KeyboardView" parent="">

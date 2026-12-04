@@ -13,8 +13,6 @@ import com.prismkeyboard.R
  */
 class SettingsActivity : AppCompatActivity() {
 
-    private var listener: SharedPreferences.OnSharedPreferenceChangeListener? = null
-
     override fun onCreate(savedInstanceState: Bundle?) {
         applyTheme(SettingsRepository.getTheme(this))
         super.onCreate(savedInstanceState)
@@ -40,7 +38,15 @@ class SettingsActivity : AppCompatActivity() {
         })
     }
 
-    inner class SettingsFragment : PreferenceFragmentCompat() {
+    /**
+     * Proper public static nested Fragment with a public no-argument constructor.
+     *
+     * Its own SharedPreferences listener registration/cleanup is scoped to this
+     * Fragment's lifecycle. All settings and theme-change behavior is preserved.
+     */
+    class SettingsFragment : PreferenceFragmentCompat() {
+
+        private var listener: SharedPreferences.OnSharedPreferenceChangeListener? = null
 
         override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
             setPreferencesFromResource(R.xml.preferences, rootKey)
