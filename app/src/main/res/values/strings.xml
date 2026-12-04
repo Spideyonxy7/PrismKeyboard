@@ -7,6 +7,9 @@
     <string name="subtype_english">English</string>
     <string name="subtype_hindi">Hindi</string>
 
+    <!-- IME service label -->
+    <string name="ime_label">Prism Keyboard</string>
+
     <!-- Settings keys (kept in sync with SettingsRepository) -->
     <string name="pref_theme">theme</string>
     <string name="pref_blur_strength">blur_strength</string>

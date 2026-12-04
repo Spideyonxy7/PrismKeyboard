@@ -22,6 +22,7 @@
     <color name="suggestion_chip_pressed">#b22a2a33</color>
     <color name="suggestion_label">#ffffffff</color>
 
+    <color name="colorAccent">#ffaa86ff</color>
     <color name="toolbar_tint">#ff8e8e96</color>
     <color name="toolbar_tint_active">#ffffffff</color>
     <color name="toolbar_bg">#00000000</color>

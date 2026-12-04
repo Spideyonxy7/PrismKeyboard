@@ -28,6 +28,7 @@
     <color name="suggestion_label">#ff1a1a1a</color>
 
     <!-- Toolbar -->
+    <color name="colorAccent">#ff7c5cff</color>
     <color name="toolbar_tint">#ffb8b8c0</color>
     <color name="toolbar_tint_active">#ff1a1a1a</color>
     <color name="toolbar_bg">#00000000</color>
