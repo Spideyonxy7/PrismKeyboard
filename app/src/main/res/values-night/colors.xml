@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Prism Keyboard - Liquid Glass design tokens (dark theme) -->
+
+    <color name="glass_surface">#e5121217</color>
+    <color name="glass_surface_dim">#c9121217</color>
+
+    <color name="key_face">#992a2a33</color>
+    <color name="key_face_pressed">#b22a2a33</color>
+    <color name="key_face_special">#8033333d</color>
+    <color name="key_face_special_pressed">#9933333d</color>
+
+    <color name="glass_highlight">#66ffffff</color>
+    <color name="glass_border">#45454d</color>
+    <color name="glass_shadow">#8a000000</color>
+
+    <color name="key_label">#ffffffff</color>
+    <color name="key_label_pressed">#ffffffff</color>
+    <color name="key_label_special">#ffa0a0a8</color>
+
+    <color name="suggestion_chip">#992a2a33</color>
+    <color name="suggestion_chip_pressed">#b22a2a33</color>
+    <color name="suggestion_label">#ffffffff</color>
+
+    <color name="toolbar_tint">#ff8e8e96</color>
+    <color name="toolbar_tint_active">#ffffffff</color>
+    <color name="toolbar_bg">#00000000</color>
+
+    <color name="calc_bg">#cc000000</color>
+    <color name="calc_panel">#e52a2a33</color>
+    <color name="calc_key">#992a2a33</color>
+    <color name="calc_key_pressed">#b23a3a45</color>
+    <color name="calc_key_op">#ffaa86ff</color>
+    <color name="calc_key_op_pressed">#b2aa86ff</color>
+    <color name="calc_text">#ffffffff</color>
+    <color name="calc_result">#ff7c5cff</color>
+    <color name="calc_history_item">#f22a2a33</color>
+    <color name="calc_history_text">#ffffffff</color>
+
+    <color name="clip_bg">#cc000000</color>
+    <color name="clip_item">#f22a2a33</color>
+    <color name="clip_item_pressed">#e52a2a33</color>
+    <color name="clip_text">#ffffffff</color>
+    <color name="clip_meta">#ff94949c</color>
+
+    <color name="divider">#1affffff</color>
+    <color name="ink_light">#ff000000</color>
+    <color name="surface_light">#ffffffff</color>
+</resources>

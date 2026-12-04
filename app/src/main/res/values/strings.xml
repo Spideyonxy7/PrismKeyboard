@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Prism Keyboard</string>
+    <string name="settings_title">Prism Keyboard Settings</string>
+
+    <!-- IME subtypes -->
+    <string name="subtype_english">English</string>
+    <string name="subtype_hindi">Hindi</string>
+
+    <!-- Settings keys (kept in sync with SettingsRepository) -->
+    <string name="pref_theme">theme</string>
+    <string name="pref_blur_strength">blur_strength</string>
+    <string name="pref_bg_transparency">bg_transparency</string>
+    <string name="pref_key_transparency">key_transparency</string>
+    <string name="pref_corner_radius">corner_radius</string>
+    <string name="pref_keyboard_height">keyboard_height</string>
+    <string name="pref_key_spacing">key_spacing</string>
+    <string name="pref_text_size">text_size</string>
+    <string name="pref_haptic">haptic</string>
+    <string name="pref_sound">sound</string>
+    <string name="pref_number_row">number_row</string>
+    <string name="pref_suggestions">suggestions</string>
+    <string name="pref_clipboard_history">clipboard_history</string>
+
+    <string name="settings_category_appearance">Appearance</string>
+    <string name="settings_category_behavior">Behavior</string>
+    <string name="settings_category_feedback">Feedback</string>
+
+    <string name="pref_title_theme">Theme</string>
+    <string name="pref_summary_theme">Light, dark or follow system</string>
+    <string name="pref_title_blur_strength">Blur strength</string>
+    <string name="pref_summary_blur_strength">Frosted glass intensity (0 = off)</string>
+    <string name="pref_title_background_transparency">Background transparency</string>
+    <string name="pref_title_key_transparency">Key transparency</string>
+    <string name="pref_title_key_corner_radius">Key corner radius</string>
+    <string name="pref_title_keyboard_height">Keyboard height</string>
+    <string name="pref_title_key_spacing">Key spacing</string>
+    <string name="pref_title_text_size">Text size</string>
+    <string name="pref_title_haptic_feedback">Haptic feedback</string>
+    <string name="pref_title_key_sound">Key sound</string>
+    <string name="pref_title_number_row">Number row</string>
+    <string name="pref_title_word_suggestions">Word suggestions</string>
+    <string name="pref_title_clipboard_history">Clipboard history</string>
+
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System</string>
+
+    <!-- Content descriptions -->
+    <string name="desc_shift">Shift</string>
+    <string name="desc_backspace">Backspace</string>
+    <string name="desc_enter">Enter</string>
+    <string name="desc_space">Space</string>
+    <string name="desc_symbols">Symbols</string>
+    <string name="desc_abc">ABC</string>
+    <string name="desc_language">Language</string>
+    <string name="desc_calculator">Calculator</string>
+    <string name="desc_clipboard">Clipboard</string>
+    <string name="desc_emoji">Emoji</string>
+    <string name="desc_gif">GIF</string>
+    <string name="desc_voice">Voice typing</string>
+    <string name="desc_settings">Settings</string>
+</resources>
