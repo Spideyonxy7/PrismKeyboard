@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Prism Keyboard themes (dark) -->
+
+    <style name="Theme.PrismKeyboard" parent="Theme.AppCompat.DayNight.DarkActionBar">
+        <item name="colorPrimary">#ff3f51b5</item>
+        <item name="colorPrimaryDark">#ff303f9f</item>
+        <item name="colorAccent">#ff7c5cff</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:textColorPrimary">#ffffffff</item>
+        <item name="android:textColorSecondary">#ffb0b0b0</item>
+    </style>
+
+    <style name="Theme.PrismKeyboard.Settings" parent="Theme.PrismKeyboard">
+        <item name="android:windowIsTranslucent">false</item>
+    </style>
+
+    <style name="Widget.PrismKeyboard.KeyboardView" parent="">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+</resources>

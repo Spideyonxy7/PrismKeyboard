@@ -1,0 +1,10 @@
+*.iml
+.gradle
+/build/
+/app/build/
+/app/app-release.apk
+.cxx/
+local.properties
+*.keystore
+*.jks
+.DS_Store

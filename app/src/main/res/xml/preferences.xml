@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="@string/settings_category_appearance">
+
+        <ListPreference
+            android:key="@string/pref_theme"
+            android:title="@string/pref_title_theme"
+            android:summary="@string/pref_summary_theme"
+            android:defaultValue="system"
+            android:entries="@array/theme_entries"
+            android:entryValues="@array/theme_values"/>
+
+        <SeekBarPreference
+            android:key="@string/pref_blur_strength"
+            android:title="@string/pref_title_blur_strength"
+            android:summary="@string/pref_summary_blur_strength"
+            android:defaultValue="40"
+            app:min="0"
+            app:max="100"/>
+
+        <SeekBarPreference
+            android:key="@string/pref_bg_transparency"
+            android:title="@string/pref_title_background_transparency"
+            android:summary="Translucency of the keyboard background"
+            android:defaultValue="20"
+            app:min="0"
+            app:max="90"/>
+
+        <SeekBarPreference
+            android:key="@string/pref_key_transparency"
+            android:title="@string/pref_title_key_transparency"
+            android:summary="Translucency of each key face"
+            android:defaultValue="35"
+            app:min="0"
+            app:max="80"/>
+
+        <SeekBarPreference
+            android:key="@string/pref_corner_radius"
+            android:title="@string/pref_title_key_corner_radius"
+            android:summary="Rounded corners of keys (dp)"
+            android:defaultValue="14"
+            app:min="4"
+            app:max="32"/>
+
+        <SeekBarPreference
+            android:key="@string/pref_keyboard_height"
+            android:title="@string/pref_title_keyboard_height"
+            android:summary="Height of the keyboard (% of window)"
+            android:defaultValue="90"
+            app:min="60"
+            app:max="100"/>
+
+        <SeekBarPreference
+            android:key="@string/pref_key_spacing"
+            android:title="@string/pref_title_key_spacing"
+            android:summary="Space between keys (dp)"
+            android:defaultValue="8"
+            app:min="4"
+            app:max="20"/>
+
+        <SeekBarPreference
+            android:key="@string/pref_text_size"
+            android:title="@string/pref_title_text_size"
+            android:summary="Key legend text size (sp)"
+            android:defaultValue="20"
+            app:min="14"
+            app:max="34"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/settings_category_behavior">
+        <SwitchPreferenceCompat
+            android:key="@string/pref_number_row"
+            android:title="@string/pref_title_number_row"
+            android:summary="Show the number row above the QWERTY layout"
+            android:defaultValue="true"/>
+        <SwitchPreferenceCompat
+            android:key="@string/pref_suggestions"
+            android:title="@string/pref_title_word_suggestions"
+            android:summary="Show word suggestions and basic autocorrection"
+            android:defaultValue="true"/>
+        <SwitchPreferenceCompat
+            android:key="@string/pref_clipboard_history"
+            android:title="@string/pref_title_clipboard_history"
+            android:summary="Remember copied items locally (opt-in)"
+            android:defaultValue="false"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/settings_category_feedback">
+        <SwitchPreferenceCompat
+            android:key="@string/pref_haptic"
+            android:title="@string/pref_title_haptic_feedback"
+            android:summary="Vibrate briefly on key press"
+            android:defaultValue="true"/>
+        <SwitchPreferenceCompat
+            android:key="@string/pref_sound"
+            android:title="@string/pref_title_key_sound"
+            android:summary="Play a subtle click sound on key press"
+            android:defaultValue="true"/>
+    </PreferenceCategory>
+
+</PreferenceScreen>

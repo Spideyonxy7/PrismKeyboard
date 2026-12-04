@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base (preferences override these at runtime) -->
+    <dimen name="keyboard_base_height_percent">90</dimen>      <!-- % of window height used by keys -->
+    <dimen name="key_default_size">1.0</dimen>                <!-- key scale multiplier -->
+    <dimen name="key_base_spacing_dp">8.0</dimen>
+    <dimen name="key_base_corner_radius_dp">14.0</dimen>
+    <dimen name="key_base_text_size_sp">20.0</dimen>
+    <dimen name="toolbar_height_dp">44.0</dimen>
+    <dimen name="suggestion_strip_height_dp">36.0</dimen>
+    <dimen name="corner_radius_container_dp">20.0</dimen>
+    <dimen name="long_press_delay_ms">550</dimen>
+</resources>

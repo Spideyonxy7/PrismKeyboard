@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Prism Keyboard - Liquid Glass design tokens (light theme) -->
+
+    <!-- Window / keyboard background surface (frosted glass) -->
+    <color name="glass_surface">#e5ffffff</color>
+    <color name="glass_surface_dim">#c9ffffff</color>
+
+    <!-- Key faces -->
+    <color name="key_face">#99ffffff</color>
+    <color name="key_face_pressed">#b2ffffff</color>
+    <color name="key_face_special">#80ffffff</color>
+    <color name="key_face_special_pressed">#99ffffff</color>
+
+    <!-- Glass highlight & border -->
+    <color name="glass_highlight">#80ffffff</color>
+    <color name="glass_border">#5a5a5a</color>
+    <color name="glass_shadow">#5a000000</color>
+
+    <!-- Key legends -->
+    <color name="key_label">#ff1a1a1a</color>
+    <color name="key_label_pressed">#ff1a1a1a</color>
+    <color name="key_label_special">#ffb8b8c0</color>
+
+    <!-- Suggestions strip -->
+    <color name="suggestion_chip">#99ffffff</color>
+    <color name="suggestion_chip_pressed">#b2ffffff</color>
+    <color name="suggestion_label">#ff1a1a1a</color>
+
+    <!-- Toolbar -->
+    <color name="toolbar_tint">#ffb8b8c0</color>
+    <color name="toolbar_tint_active">#ff1a1a1a</color>
+    <color name="toolbar_bg">#00000000</color>
+
+    <!-- Calculator popup -->
+    <color name="calc_bg">#cc000000</color>
+    <color name="calc_panel">#e5ffffff</color>
+    <color name="calc_key">#99ffffff</color>
+    <color name="calc_key_pressed">#b2ffffff</color>
+    <color name="calc_key_op">#ff7c5cff</color>
+    <color name="calc_key_op_pressed">#b27c5cff</color>
+    <color name="calc_text">#ff1a1a1a</color>
+    <color name="calc_result">#ff3f51b5</color>
+    <color name="calc_history_item">#f2ffffff</color>
+    <color name="calc_history_text">#ff1a1a1a</color>
+
+    <!-- Clipboard popup -->
+    <color name="clip_bg">#cc000000</color>
+    <color name="clip_item">#f2ffffff</color>
+    <color name="clip_item_pressed">#e5ffffff</color>
+    <color name="clip_text">#ff1a1a1a</color>
+    <color name="clip_meta">#ff757575</color>
+
+    <!-- Generic -->
+    <color name="divider">#1a000000</color>
+    <color name="ink_light">#ff000000</color>
+    <color name="surface_light">#ffffffff</color>
+</resources>
